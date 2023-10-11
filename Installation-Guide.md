@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome to the installation guide for XSUI on various platforms. Follow the platform-specific instructions below to set up XSUI in your project.
 
 ## macOS
