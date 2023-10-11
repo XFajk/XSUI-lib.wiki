@@ -13,7 +13,7 @@ XSUI (Xfajk's SDL User Interface) is a powerful and versatile library designed f
 
 ## Getting Started
 
-To get started with XSUI, check out our [installation guide](link-to-installation-guide) and [tutorials](link-to-tutorials) to learn how to incorporate XSUI into your projects. Whether you're building games, applications, or interactive experiences, XSUI provides the tools you need to create stunning user interfaces.
+To get started with XSUI, check out our [installation guide](https://github.com/XFajk/XSUI-lib/wiki/Installation-Guide) and [tutorials](link-to-tutorials) to learn how to incorporate XSUI into your projects. Whether you're building games, applications, or interactive experiences, XSUI provides the tools you need to create stunning user interfaces.
 
 ## Compatibility
 
